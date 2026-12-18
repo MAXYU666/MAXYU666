@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/banner.png" alt="soft pink banner" width="100%" />
+  <img src="assets/soft-banner.png" alt="soft pink banner" width="100%" />
 </p>
 
 <h1 align="center">♡ 𝒽𝒾 𝒕𝒽𝒆𝓇𝒆, 𝒾'𝓂 𝑀𝐴𝑋𝑌𝑈666 ♡</h1>
