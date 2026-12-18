@@ -66,8 +66,9 @@
 ### 🫖 我的动态
 
 <p align="center">
-  <img height="160" src="https://github-readme-stats-six-lovat-84.vercel.app/api?username=MAXYU666&show_icons=true&theme=pink&hide_border=true&count_private=true" alt="GitHub Stats" />
-  <img height="160" src="https://github-readme-stats-six-lovat-84.vercel.app/api/top-langs/?username=MAXYU666&layout=compact&theme=pink&hide_border=true" alt="Top Languages" />
+  <img src="https://img.shields.io/badge/📦-Repositories%20·%204-DDA0FF?style=flat-square&logo=github&logoColor=white" alt="repositories" />
+  <img src="https://img.shields.io/badge/💖-Tauri%20·%20Rust%20Desktop-FF9BB3?style=flat-square&logo=tauri&logoColor=white" alt="stack" />
+  <img src="https://img.shields.io/badge/🌱-Frontend%20·%20Tooling-FFC2D6?style=flat-square&logo=javascript&logoColor=white" alt="learning" />
 </p>
 
 <p align="center">
