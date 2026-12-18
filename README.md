@@ -66,8 +66,8 @@
 ### 🫖 我的动态
 
 <p align="center">
-  <img height="160" src="https://github-readme-stats.vercel.app/api?username=MAXYU666&show_icons=true&theme=pink&hide_border=true&count_private=true" alt="GitHub Stats" />
-  <img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=MAXYU666&layout=compact&theme=pink&hide_border=true" alt="Top Languages" />
+  <img height="160" src="https://github-readme-stats-six-lovat-84.vercel.app/api?username=MAXYU666&show_icons=true&theme=pink&hide_border=true&count_private=true" alt="GitHub Stats" />
+  <img height="160" src="https://github-readme-stats-six-lovat-84.vercel.app/api/top-langs/?username=MAXYU666&layout=compact&theme=pink&hide_border=true" alt="Top Languages" />
 </p>
 
 <p align="center">
