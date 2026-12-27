@@ -1,88 +1,72 @@
 <p align="center">
-  <img src="assets/lolita-banner.png" alt="sweet lolita banner" width="100%" />
-</p>
-
-<h1 align="center">🎀 ♡ 𝒽𝒾 𝒽𝒶𝓃𝒹, 𝒾'𝓂 𝑀𝐴𝑋𝑌𝑈666 ♡ 🎀</h1>
-
-<p align="center">
-  <em>♡ 喜欢折腾桌面小应用、前端交互与甜甜的交互动效，像穿蕾丝裙摆一样认真写代码 ♡</em>
-  <br /><br />
-  <a href="https://maxyu666.github.io/countdown-2027/"><img src="https://img.shields.io/badge/📍-Wuhan%2C%20China-FF9BB3?style=for-the-badge&logo=github&logoColor=white" alt="location" /></a>
-  <a href="https://github.com/MAXYU666"><img src="https://img.shields.io/badge/♡-GitHub%20@MAXYU666-FFC2D6?style=for-the-badge&logo=github&logoColor=white" alt="github" /></a>
+  <img src="assets/terminal-banner.svg" alt="maxyu666@github:~$ whoami" width="100%" />
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/♡-keep%20cute%2C%20keep%20sweet%2C%20keep%20coding-DDA0FF?style=flat-square&logo=heart&logoColor=white" alt="motto" />
+  <img src="https://img.shields.io/badge/Windows-0D1117?style=flat-square&logo=windows11&logoColor=00FF9C&labelColor=161B22" alt="Windows" />
+  <img src="https://img.shields.io/badge/Rust-0D1117?style=flat-square&logo=rust&logoColor=00FF9C&labelColor=161B22" alt="Rust" />
+  <img src="https://img.shields.io/badge/Tauri%202-0D1117?style=flat-square&logo=tauri&logoColor=00FF9C&labelColor=161B22" alt="Tauri 2" />
+  <img src="https://img.shields.io/badge/JavaScript-0D1117?style=flat-square&logo=javascript&logoColor=00FF9C&labelColor=161B22" alt="JavaScript" />
+  <img src="https://img.shields.io/badge/PowerShell-0D1117?style=flat-square&logo=powershell&logoColor=00FF9C&labelColor=161B22" alt="PowerShell" />
 </p>
 
-<p align="center">🧵 · · · · · · · · · · · · · · · · · · · · · · · · · 🧵</p>
+```text
+[ 0x01 ] whoami
+────────────────────────────────────────────────────────────────
+  MAXYU666          一个人写桌面软件的地方
+  LOC               Wuhan, CN
+  MODE              一个人 · 全栈 · 从界面画到安装包
+  RULE              能双击装上的才算做完，跑不起来的都叫草稿
+[ 0x02 ] stack
+────────────────────────────────────────────────────────────────
+  LANG              Rust · JavaScript · HTML/CSS · PowerShell
+  DESKTOP           Tauri 2 · GPUI · 原生 Win32 打包
+  WEB               Vite · 原生 DOM · 无框架页面
+  TOOLING           Git · GitHub Actions · PyInstaller
+[ 0x03 ] projects
+────────────────────────────────────────────────────────────────
+```
 
-### 🎀 关于我
+### `›` StarVideo ・ 星星视频
 
-- 🔭 现在在做 **Tauri 桌面应用** 和 **Web 页面**
-- 🌱 在慢慢打磨 Rust、前端工程化与本地工具链
-- 💖 喜欢播放器、交互动效、静态站点和自动化小工具
-- 📫 有想法可以通过 GitHub Issues 找我聊天呀～
+> 玻璃质感的本地音视频播放器：播放队列、媒体库、均衡器、画中画 / 迷你播放器，
+> 参照 Apple Music 与新版微信的交互，从界面动效一路做到可双击安装的 `setup.exe`。
 
-### 🧁 我的小技能
+![Rust](https://img.shields.io/badge/Rust-0D1117?style=flat-square&logo=rust&logoColor=00FF9C&labelColor=161B22)
+![Tauri 2](https://img.shields.io/badge/Tauri%202-0D1117?style=flat-square&logo=tauri&logoColor=00FF9C&labelColor=161B22)
+![JavaScript](https://img.shields.io/badge/JavaScript-0D1117?style=flat-square&logo=javascript&logoColor=00FF9C&labelColor=161B22)
 
-**语言 / 框架**
+`$ ./StarVideo --source` → [github.com/MAXYU666/StarVideo](https://github.com/MAXYU666/StarVideo)
 
-![JavaScript](https://img.shields.io/badge/JavaScript-FFC2D6?style=flat-square&logo=javascript&logoColor=white)
-![HTML5](https://img.shields.io/badge/HTML5-FFD1DC?style=flat-square&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-DDA0FF?style=flat-square&logo=css3&logoColor=white)
-![Rust](https://img.shields.io/badge/Rust-FF9BB3?style=flat-square&logo=rust&logoColor=white)
-![Tauri](https://img.shields.io/badge/Tauri-B5EAD7?style=flat-square&logo=tauri&logoColor=white)
+### `›` countdown-2027 ・ 跨年倒计时
 
-**工具 / 环境**
+> 2027 跨年倒计时网页：星空背景 + 到点烟花，纯 HTML / CSS / JS，GitHub Pages 部署，打开就能用。
 
-![Git](https://img.shields.io/badge/Git-F8A5D8?style=flat-square&logo=git&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-DDA0FF?style=flat-square&logo=nodedotjs&logoColor=white)
-![PowerShell](https://img.shields.io/badge/PowerShell-FFC2D6?style=flat-square&logo=powershell&logoColor=white)
-![Windows](https://img.shields.io/badge/Windows-FF9BB3?style=flat-square&logo=windows&logoColor=white)
+![HTML5](https://img.shields.io/badge/HTML5-0D1117?style=flat-square&logo=html5&logoColor=00FF9C&labelColor=161B22)
+![CSS3](https://img.shields.io/badge/CSS3-0D1117?style=flat-square&logo=css3&logoColor=00FF9C&labelColor=161B22)
 
-### 🩰 精选项目
+`$ curl -L` → [maxyu666.github.io/countdown-2027](https://maxyu666.github.io/countdown-2027/)
 
-> 🎀 🍓 **StarVideo** ・ 星星视频
->
-> 玻璃质感的本地音视频播放器，支持播放队列、媒体库、均衡器、画中画 / 迷你播放器。
-> >
-> ![Rust](https://img.shields.io/badge/Rust-FFD1DC?style=flat-square&logo=rust&logoColor=white)
-> ![Tauri 2](https://img.shields.io/badge/Tauri%202-B5EAD7?style=flat-square&logo=tauri&logoColor=white)
-> ![JavaScript](https://img.shields.io/badge/JavaScript-FFC2D6?style=flat-square&logo=javascript&logoColor=white)
->
-> 🔗 [Releases 下载](https://github.com/MAXYU666/StarVideo)
-> 
-> 🎀 🍬 **countdown-2027** ・ 跨年倒计时
->
-> 2027 跨年倒计时网页：星空背景 + 到点烟花特效，纯 HTML / CSS / JS，GitHub Pages 部署。
->
-> ![HTML5](https://img.shields.io/badge/HTML5-FF9BB3?style=flat-square&logo=html5&logoColor=white)
-> > ![CSS3](https://img.shields.io/badge/CSS3-DDA0FF?style=flat-square&logo=css3&logoColor=white)
-> ![JavaScript](https://img.shields.io/badge/JavaScript-FFC2D6?style=flat-square&logo=javascript&logoColor=white)
->
-> 🌐 [在线预览](https://maxyu666.github.io/countdown-2027/)
+```text
+[ 0x04 ] 还有一些不公开的桌面小工具，在私有仓库里自己用。
+[ 0x05 ] stats
+────────────────────────────────────────────────────────────────
+```
 
-### 🫖 我的动态
-
-<p align="center">
-  <img src="https://img.shields.io/badge/📦-Repositories%20·%204-DDA0FF?style=flat-square&logo=github&logoColor=white" alt="repositories" />
-  <img src="https://img.shields.io/badge/💖-Tauri%20·%20Rust%20Desktop-FF9BB3?style=flat-square&logo=tauri&logoColor=white" alt="stack" />
-  <img src="https://img.shields.io/badge/🌱-Frontend%20·%20Tooling-FFC2D6?style=flat-square&logo=javascript&logoColor=white" alt="learning" />
+<p>
+  <img height="150" src="https://github-readme-stats.vercel.app/api?username=MAXYU666&show_icons=true&hide_title=true&hide_border=true&bg_color=0D1117&title_color=00FF9C&text_color=C9D1D9&icon_color=00FF9C" alt="GitHub stats" />
+  <img height="150" src="https://github-readme-stats.vercel.app/api/top-langs/?username=MAXYU666&layout=compact&hide_border=true&bg_color=0D1117&title_color=00FF9C&text_color=C9D1D9" alt="Top languages" />
 </p>
 
-<p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=MAXYU666&theme=pink&hide_border=true" alt="Streak" />
-</p>
-
-### 🌷 正在努力中
-
-- 完善 StarVideo 的格式支持与播放体验
-- 沉淀更多可复用的前端组件与小工具
-- 持续补充可爱的个人项目与文档
-
----
-
-<p align="center">🧵 · · · · · · · · · · · · · · · · · · · · · · · · · 🧵</p>
-
-<p align="center"><i>🎀 穿着蓬蓬裙摆写代码，慢慢把自己也养成小淑女 🎀</i></p>
+```text
+[ 0x06 ] now
+────────────────────────────────────────────────────────────────
+  RUNNING   StarVideo 的格式兼容与播放体验
+  BUILDING  更多能双击装上的 Windows 工具
+  READING   Apple HIG · Windows 11 Fluent · 各种开源播放器源码
+  CONTACT   GitHub Issues 就行，别的都不用
+────────────────────────────────────────────────────────────────
+$ echo "不追热点，只把手里这几件东西做到能交付。"
+不追热点，只把手里这几件东西做到能交付。
+$ █
+```
